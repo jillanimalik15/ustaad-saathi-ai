@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ustaad Saathi AI helps Pakistani teachers generate practical, curriculum-aware lesson plans in English or Urdu." />
+  <title>Ustaad Saathi AI | Lesson Planner for Pakistan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Nastaliq+Urdu:wght@500;600&display=swap" rel="stylesheet">
+  <script src="https://js.puter.com/v2/"></script>
+  <style>
+    :root { --green:#0b6b4f; --green2:#12805f; --cream:#f6f3e9; --ink:#17332b; --muted:#66776f; --card:#fff; --line:#dce7e1; --gold:#e5b949; --danger:#ad2e24; --shadow:0 16px 40px rgba(18,64,49,.10); }
+    *{box-sizing:border-box} body{margin:0;font-family:Inter,Arial,sans-serif;background:linear-gradient(135deg,#f7faf8 0%,#eef7f2 45%,#fff8e8 100%);color:var(--ink);min-height:100vh}
+    header{padding:22px 5vw;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(11,107,79,.12);background:rgba(255,255,255,.8);backdrop-filter:blur(12px);position:sticky;top:0;z-index:10}
+    .brand{display:flex;align-items:center;gap:12px}.logo{width:46px;height:46px;border-radius:14px;background:linear-gradient(145deg,var(--green),#0e9a6d);display:grid;place-items:center;color:#fff;font-size:24px;box-shadow:0 8px 20px rgba(11,107,79,.25)}
+    .brand h1{font-size:1.08rem;margin:0}.brand small{display:block;color:var(--muted);margin-top:2px}.badge{background:#e6f4ed;color:var(--green);font-weight:700;border-radius:999px;padding:8px 12px;font-size:.78rem}
+    main{width:min(1240px,92vw);margin:34px auto 60px}.hero{display:grid;grid-template-columns:1.35fr .65fr;gap:28px;align-items:center;margin-bottom:26px}.hero h2{font-size:clamp(2rem,4vw,4rem);line-height:1.04;margin:0 0 14px;letter-spacing:-.04em}.hero h2 span{color:var(--green)}.hero p{font-size:1.05rem;color:var(--muted);line-height:1.7;margin:0}.hero-card{background:linear-gradient(145deg,var(--green),#084a38);color:#fff;padding:24px;border-radius:24px;box-shadow:var(--shadow)}.hero-card strong{font-size:1.1rem}.hero-card ul{padding-left:20px;line-height:1.8;margin-bottom:0}
+    .app{display:grid;grid-template-columns:420px 1fr;gap:24px}.panel{background:rgba(255,255,255,.94);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow)}.form-panel{padding:24px;height:max-content}.output-panel{min-height:780px;overflow:hidden}
+    .section-title{font-size:1.15rem;margin:0 0 4px}.section-sub{color:var(--muted);font-size:.86rem;margin:0 0 20px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{margin-bottom:14px}.field label{display:block;font-size:.81rem;font-weight:700;margin-bottom:7px;color:#315249}.field input,.field select,.field textarea{width:100%;border:1px solid #cfded7;border-radius:12px;padding:12px 13px;font:inherit;background:#fbfdfc;color:var(--ink);outline:none;transition:.2s}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--green2);box-shadow:0 0 0 3px rgba(18,128,95,.12)}.field textarea{min-height:82px;resize:vertical}.hint{font-size:.72rem;color:var(--muted);margin-top:5px}
+    .checks{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 18px}.check{display:flex;gap:8px;align-items:center;background:#f6faf8;border:1px solid var(--line);padding:10px;border-radius:12px;font-size:.78rem}.check input{accent-color:var(--green)}
+    button{border:0;border-radius:13px;padding:13px 16px;font:inherit;font-weight:800;cursor:pointer;transition:.2s}.primary{width:100%;background:linear-gradient(135deg,var(--green),var(--green2));color:#fff;box-shadow:0 10px 22px rgba(11,107,79,.22)}button:hover{transform:translateY(-1px)}button:disabled{opacity:.55;cursor:not-allowed;transform:none}.secondary{background:#edf5f1;color:var(--green)}.danger{background:#fff0ee;color:var(--danger)}
+    .output-head{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:18px 22px;border-bottom:1px solid var(--line);background:#fbfdfc}.actions{display:flex;gap:8px;flex-wrap:wrap}.actions button{padding:9px 11px;font-size:.78rem}.result{padding:28px;line-height:1.65}.empty{display:grid;place-items:center;text-align:center;min-height:680px;color:var(--muted);padding:40px}.empty-icon{font-size:58px;margin-bottom:12px}.result h1,.result h2,.result h3{color:var(--green);line-height:1.3}.result h1{font-size:1.65rem;border-bottom:3px solid var(--gold);padding-bottom:10px}.result h2{font-size:1.2rem;margin-top:26px}.result table{width:100%;border-collapse:collapse;margin:14px 0;font-size:.91rem}.result th,.result td{border:1px solid #cadbd3;padding:10px;text-align:left;vertical-align:top}.result th{background:#eaf5ef;color:#174d3d}.result blockquote{background:#f5f9f7;border-left:4px solid var(--gold);padding:12px 16px;margin:14px 0}.urdu{font-family:'Noto Nastaliq Urdu',serif;direction:rtl;text-align:right;font-size:1.06rem;line-height:2.15}.loading{display:none;padding:42px;text-align:center}.spinner{width:46px;height:46px;border:5px solid #dcece5;border-top-color:var(--green);border-radius:50%;animation:spin .9s linear infinite;margin:0 auto 14px}@keyframes spin{to{transform:rotate(360deg)}}
+    .notice{margin-top:13px;font-size:.73rem;color:var(--muted);line-height:1.5}.toast{position:fixed;bottom:24px;right:24px;background:#17332b;color:#fff;padding:12px 16px;border-radius:12px;box-shadow:var(--shadow);display:none;z-index:50}.history{margin-top:18px;border-top:1px solid var(--line);padding-top:16px}.history h3{font-size:.9rem;margin:0 0 10px}.history-list{display:grid;gap:7px}.history-item{display:flex;justify-content:space-between;gap:8px;align-items:center;background:#f7faf8;border:1px solid var(--line);border-radius:10px;padding:9px;font-size:.75rem}.history-item button{padding:5px 8px;font-size:.7rem}
+    footer{text-align:center;color:var(--muted);font-size:.77rem;padding:8px 20px 30px}footer a{color:var(--green);font-weight:700;text-decoration:none}
+    @media(max-width:980px){.hero,.app{grid-template-columns:1fr}.hero-card{display:none}.form-panel{position:static}.output-panel{min-height:650px}}@media(max-width:560px){header{padding:14px 4vw}.badge{display:none}main{width:94vw;margin-top:22px}.grid2,.checks{grid-template-columns:1fr}.hero h2{font-size:2.35rem}.form-panel,.result{padding:18px}.output-head{align-items:flex-start;flex-direction:column}.actions{width:100%}}
+    @media print{header,.hero,.form-panel,.output-head,footer,.toast{display:none!important}body{background:#fff}.app{display:block}.output-panel{border:0;box-shadow:none}.result{padding:0}.result h1{color:#000}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="brand"><div class="logo">📚</div><div><h1>Ustaad Saathi AI</h1><small>Lesson planning, made practical.</small></div></div>
+  <span class="badge">Built for Pakistan's Teachers 🇵🇰</span>
+</header>
+<main>
+  <section class="hero">
+    <div><h2>Turn class details into a <span>ready-to-teach lesson plan.</span></h2><p>Generate structured, inclusive and locally relevant lesson plans in English or Urdu—complete with objectives, activities, assessment, differentiation and homework.</p></div>
+    <aside class="hero-card"><strong>Designed for real classrooms</strong><ul><li>Low-resource activity options</li><li>SNC / provincial curriculum awareness</li><li>Large-class differentiation</li><li>English and Urdu outputs</li></ul></aside>
+  </section>
+  <section class="app">
+    <form class="panel form-panel" id="lessonForm">
+      <h3 class="section-title">Lesson Details</h3><p class="section-sub">Complete the fields below. Required fields are marked *</p>
+      <div class="grid2">
+        <div class="field"><label for="grade">Grade / Class *</label><select id="grade" required><option value="">Select</option><option>Prep / KG</option><option>Grade 1</option><option>Grade 2</option><option>Grade 3</option><option>Grade 4</option><option>Grade 5</option><option>Grade 6</option><option>Grade 7</option><option>Grade 8</option><option>Grade 9</option><option>Grade 10</option><option>Grade 11</option><option>Grade 12</option></select></div>
+        <div class="field"><label for="subject">Subject *</label><input id="subject" placeholder="e.g., Science" required /></div>
+      </div>
+      <div class="field"><label for="topic">Topic / Unit *</label><input id="topic" placeholder="e.g., Photosynthesis" required /></div>
+      <div class="grid2">
+        <div class="field"><label for="duration">Duration *</label><select id="duration" required><option>30 minutes</option><option selected>40 minutes</option><option>45 minutes</option><option>60 minutes</option><option>80 minutes</option><option>Double period</option></select></div>
+        <div class="field"><label for="students">Class Size</label><input id="students" type="number" min="1" max="200" value="35" /></div>
+      </div>
+      <div class="grid2">
+        <div class="field"><label for="language">Output Language</label><select id="language"><option value="English">English</option><option value="Urdu">Urdu</option><option value="Bilingual">Bilingual</option></select></div>
+        <div class="field"><label for="board">Curriculum</label><select id="board"><option>Pakistan SNC / National Curriculum</option><option>Punjab Curriculum</option><option>Federal Board</option><option>Sindh Curriculum</option><option>Khyber Pakhtunkhwa Curriculum</option><option>Balochistan Curriculum</option><option>Cambridge / O Level</option><option>Other</option></select></div>
+      </div>
+      <div class="field"><label for="level">Learner Level</label><select id="level"><option>Mixed ability</option><option>Mostly beginner</option><option>Average</option><option>Advanced</option></select></div>
+      <div class="field"><label for="resources">Available Resources</label><input id="resources" placeholder="Whiteboard, textbook, chart paper..." /><div class="hint">Leave blank for a low-resource lesson.</div></div>
+      <div class="field"><label for="needs">Learning Needs / Context</label><textarea id="needs" placeholder="e.g., 2 students need extra support; rural context; limited internet"></textarea></div>
+      <div class="field"><label for="prior">Prior Knowledge</label><textarea id="prior" placeholder="What students already know (optional)"></textarea></div>
+      <div class="checks">
+        <label class="check"><input type="checkbox" id="groupwork" checked> Group activity</label>
+        <label class="check"><input type="checkbox" id="assessment" checked> Formative assessment</label>
+        <label class="check"><input type="checkbox" id="homework" checked> Homework</label>
+        <label class="check"><input type="checkbox" id="values" checked> Values / life skills</label>
+      </div>
+      <button class="primary" id="generateBtn" type="submit">✨ Generate AI Lesson Plan</button>
+      <div class="notice">The AI may ask you to sign in through Puter. No developer API key is stored in this project. Always review the plan before classroom use.</div>
+      <div class="history"><h3>Recent Plans</h3><div id="historyList" class="history-list"><span class="hint">No saved plans yet.</span></div></div>
+    </form>
+    <section class="panel output-panel">
+      <div class="output-head"><div><strong>Your Lesson Plan</strong><div class="hint" id="statusText">Ready when you are.</div></div><div class="actions"><button class="secondary" id="copyBtn" type="button">Copy</button><button class="secondary" id="downloadBtn" type="button">Download</button><button class="secondary" id="printBtn" type="button">Print / PDF</button><button class="danger" id="clearBtn" type="button">Clear</button></div></div>
+      <div class="loading" id="loading"><div class="spinner"></div><strong>Designing your lesson...</strong><p class="hint">Creating objectives, activities and assessment.</p></div>
+      <div class="empty" id="empty"><div><div class="empty-icon">🧑‍🏫</div><h3>A thoughtful plan starts here</h3><p>Enter your class details and generate a complete lesson plan.</p></div></div>
+      <article class="result" id="result" hidden></article>
+    </section>
+  </section>
+</main>
+<footer>Built for teachers in Pakistan • AI powered by <a href="https://developer.puter.com" target="_blank" rel="noopener">Puter</a> • Review and adapt before teaching.</footer>
+<div class="toast" id="toast"></div>
+<script>
+const $ = id => document.getElementById(id);
+const form = $('lessonForm'), result = $('result'), empty = $('empty'), loading = $('loading'), generateBtn = $('generateBtn');
+let currentText = '';
+
+function escapeHtml(s=''){return s.replace(/[&<>'"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#039;','"':'&quot;'}[c]));}
+function simpleMarkdown(md){
+  let html=escapeHtml(md).replace(/^### (.*)$/gm,'<h3>$1</h3>').replace(/^## (.*)$/gm,'<h2>$1</h2>').replace(/^# (.*)$/gm,'<h1>$1</h1>').replace(/\*\*(.*?)\*\*/g,'<strong>$1</strong>').replace(/^[-*] (.*)$/gm,'<li>$1</li>').replace(/^> (.*)$/gm,'<blockquote>$1</blockquote>');
+  html=html.replace(/(?:<li>.*?<\/li>\n?)+/gs,m=>'<ul>'+m+'</ul>');
+  html=html.split(/\n{2,}/).map(b=>/^<(h\d|ul|blockquote)/.test(b.trim())?b:'<p>'+b.replace(/\n/g,'<br>')+'</p>').join('');
+  return html;
+}
+function getData(){return {grade:$('grade').value,subject:$('subject').value.trim(),topic:$('topic').value.trim(),duration:$('duration').value,students:$('students').value||'not specified',language:$('language').value,board:$('board').value,level:$('level').value,resources:$('resources').value.trim()||'basic classroom resources only',needs:$('needs').value.trim()||'mixed classroom with no additional information provided',prior:$('prior').value.trim()||'not specified',groupwork:$('groupwork').checked,assessment:$('assessment').checked,homework:$('homework').checked,values:$('values').checked};}
+function buildPrompt(d){return `You are Ustaad Saathi AI, an expert instructional designer for Pakistani schools. Create an original, classroom-ready lesson plan using the teacher's details below.
+
+TEACHER INPUT
+Grade: ${d.grade}
+Subject: ${d.subject}
+Topic: ${d.topic}
+Duration: ${d.duration}
+Class size: ${d.students}
+Curriculum context: ${d.board}
+Learner level: ${d.level}
+Output language: ${d.language}
+Available resources: ${d.resources}
+Learning needs/context: ${d.needs}
+Prior knowledge: ${d.prior}
+Include group work: ${d.groupwork}
+Include formative assessment: ${d.assessment}
+Include homework: ${d.homework}
+Include values/life skills: ${d.values}
+
+INSTRUCTIONS
+1. Keep the plan practical for Pakistani classrooms, including low-resource and large-class realities.
+2. Align objectives with the selected grade and curriculum context without claiming exact textbook page references.
+3. Use measurable learning objectives with action verbs.
+4. Ensure all timed lesson stages add up approximately to ${d.duration}.
+5. Include differentiation for struggling and advanced learners, inclusive strategies, likely misconceptions, safety notes where relevant, and a quick teacher reflection.
+6. Use locally relatable examples while avoiding stereotypes or political/religious controversy.
+7. For Urdu, write clear professional Urdu. For Bilingual, use English headings with key instructions in Urdu too.
+8. Do not add disclaimers or mention being an AI.
+
+FORMAT IN MARKDOWN
+# Lesson Plan: [Topic]
+**Class Profile** (compact summary)
+## Learning Objectives
+## Success Criteria
+## Key Vocabulary
+## Resources
+## Lesson Sequence
+Use a markdown table with columns: Time, Stage, Teacher Actions, Student Actions, Assessment.
+## Differentiation & Inclusion
+## Common Misconceptions
+## Values / Life Skills
+## Homework / Extension
+## Teacher Reflection
+Finish with a 3-item exit ticket.`;}
+function fallbackPlan(d){return `# Lesson Plan: ${d.topic}\n\n**Class Profile:** ${d.grade} | ${d.subject} | ${d.duration} | ${d.students} learners | ${d.board}\n\n## Learning Objectives\n- Explain the main idea of ${d.topic}.\n- Apply the concept through a guided classroom task.\n- Demonstrate understanding through a short formative check.\n\n## Success Criteria\n- I can describe the topic in my own words.\n- I can complete the assigned task with evidence.\n- I can answer at least two exit-ticket questions correctly.\n\n## Key Vocabulary\nTeacher selects 4–6 age-appropriate terms linked to ${d.topic}.\n\n## Resources\n${d.resources}.\n\n## Lesson Sequence\n\n**5 minutes — Starter:** Ask a locally relevant question or show an everyday example connected to ${d.topic}. Collect 3–4 quick responses.\n\n**10 minutes — Explanation:** Introduce the concept in small steps. Model one example on the board and check understanding with thumbs up/down.\n\n**15 minutes — Guided Practice:** Learners work ${d.groupwork?'in pairs/groups':'individually'} on a short task. Teacher circulates, prompts and supports.\n\n**7 minutes — Independent Check:** Learners complete a short application question. Review common errors.\n\n**3 minutes — Exit Ticket:** 1) One key idea, 2) one example, 3) one question they still have.\n\n## Differentiation & Inclusion\n- Provide sentence starters, peer support and a worked example for learners needing support.\n- Give advanced learners a challenge question requiring justification or a new example.\n- Use verbal, written and visual explanation where possible.\n\n## Common Misconceptions\nIdentify two likely misconceptions during questioning and correct them using examples/non-examples.\n\n## Values / Life Skills\n${d.values?'Collaboration, respectful listening, responsibility and confidence.':'Not selected.'}\n\n## Homework / Extension\n${d.homework?'Find one real-life example of '+d.topic+' and explain it in 3–5 sentences.':'No homework selected.'}\n\n## Teacher Reflection\nWhat worked? Who needs support? What should be adjusted next lesson?\n\n> Offline fallback plan generated. Use the AI button again when connected for a more detailed customised version.`;}
+function extractText(resp){if(typeof resp==='string')return resp;if(resp?.message?.content){if(typeof resp.message.content==='string')return resp.message.content;if(Array.isArray(resp.message.content))return resp.message.content.map(x=>x.text||'').join('');}return resp?.text||String(resp||'');}
+function showToast(msg){$('toast').textContent=msg;$('toast').style.display='block';setTimeout(()=>$('toast').style.display='none',2200)}
+function render(text,lang){currentText=text;result.innerHTML=simpleMarkdown(text);result.hidden=false;empty.style.display='none';loading.style.display='none';result.classList.toggle('urdu',lang==='Urdu');$('statusText').textContent='Generated and saved locally.';}
+function saveHistory(d,text){const history=JSON.parse(localStorage.getItem('ustaadHistory')||'[]');history.unshift({id:Date.now(),title:`${d.grade} • ${d.subject} • ${d.topic}`,text,language:d.language,date:new Date().toLocaleString()});localStorage.setItem('ustaadHistory',JSON.stringify(history.slice(0,5)));loadHistory();}
+function loadHistory(){const list=$('historyList'),history=JSON.parse(localStorage.getItem('ustaadHistory')||'[]');if(!history.length){list.innerHTML='<span class="hint">No saved plans yet.</span>';return;}list.innerHTML=history.map(h=>`<div class="history-item"><div><strong>${escapeHtml(h.title)}</strong><br><span class="hint">${escapeHtml(h.date)}</span></div><button type="button" class="secondary" onclick="openHistory(${h.id})">Open</button></div>`).join('');}
+window.openHistory=id=>{const h=JSON.parse(localStorage.getItem('ustaadHistory')||'[]').find(x=>x.id===id);if(h){render(h.text,h.language);showToast('Saved plan opened');}};
+form.addEventListener('submit',async e=>{e.preventDefault();if(!form.reportValidity())return;const d=getData();generateBtn.disabled=true;loading.style.display='block';empty.style.display='none';result.hidden=true;$('statusText').textContent='Generating with AI...';try{const response=await puter.ai.chat(buildPrompt(d),{model:'gpt-5.4-nano'});const text=extractText(response).trim();if(!text)throw new Error('Empty response');render(text,d.language);saveHistory(d,text);}catch(err){console.error(err);const text=fallbackPlan(d);render(text,d.language);saveHistory(d,text);$('statusText').textContent='Offline fallback generated.';showToast('AI unavailable; fallback plan created');}finally{generateBtn.disabled=false;}});
+$('copyBtn').onclick=async()=>{if(!currentText)return showToast('Generate a plan first');await navigator.clipboard.writeText(currentText);showToast('Copied to clipboard');};
+$('downloadBtn').onclick=()=>{if(!currentText)return showToast('Generate a plan first');const d=getData();const blob=new Blob([currentText],{type:'text/plain;charset=utf-8'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=`lesson-plan-${(d.topic||'ustaad-saathi').replace(/[^a-z0-9]+/gi,'-').toLowerCase()}.txt`;a.click();URL.revokeObjectURL(a.href);};
+$('printBtn').onclick=()=>{if(!currentText)return showToast('Generate a plan first');window.print();};
+$('clearBtn').onclick=()=>{currentText='';result.hidden=true;result.innerHTML='';empty.style.display='grid';$('statusText').textContent='Ready when you are.';};
+loadHistory();
+</script>
+</body>
+</html>
