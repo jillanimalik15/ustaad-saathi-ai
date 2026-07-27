@@ -73,7 +73,7 @@ markdown
 
 ### Mobile or Print View
 
-![Mobile responsive or print view](screenshots/03-print-or-mobile-view.png)
+![Mobile responsive or print view](screenshots/03-mobile-view.png)
 
 ## Run Locally
 
