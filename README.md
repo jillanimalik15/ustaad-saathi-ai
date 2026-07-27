@@ -60,11 +60,8 @@ The complete prompt is visible in `index.html` inside the `buildPrompt()` functi
 
 ## Screenshots
 
-```markdown
-01-home-page.png
-02-generated-lesson-plan.png
-03-print-or-mobile-view.png
-```## App Screenshots
+markdown
+## App Screenshots
 
 ### Home Page
 
@@ -76,7 +73,7 @@ The complete prompt is visible in `index.html` inside the `buildPrompt()` functi
 
 ### Mobile or Print View
 
-![Mobile responsive or print view](screenshots/03-mobile-view.png)
+![Mobile responsive or print view](screenshots/03-print-or-mobile-view.png)
 
 ## Run Locally
 
@@ -90,7 +87,11 @@ No installation is required.
 python -m http.server 8000
 ```
 
-4. Open `http://localhost:8000`.
+4. Open:
+
+```text
+http://localhost:8000
+```
 
 ## Free Deployment on Vercel
 
