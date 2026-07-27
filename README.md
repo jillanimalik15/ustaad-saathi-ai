@@ -61,9 +61,9 @@ The complete prompt is visible in `index.html` inside the `buildPrompt()` functi
 ## Screenshots
 
 ```markdown
-![Home screen](screenshots/01-home.png)
-![Generated lesson plan](screenshots/02-generated-plan.png)
-![Mobile view](screenshots/03-mobile-view.png)
+01-home-page.png
+02-generated-lesson-plan.png
+03-print-or-mobile-view.png
 ```## App Screenshots
 
 ### Home Page
