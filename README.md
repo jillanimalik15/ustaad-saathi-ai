@@ -60,19 +60,23 @@ The complete prompt is visible in `index.html` inside the `buildPrompt()` functi
 
 ## Screenshots
 
-Add at least three screenshots after opening the app:
-
-1. `screenshots/01-home.png` — home page and lesson form
-2. `screenshots/02-generated-plan.png` — generated lesson plan
-3. `screenshots/03-mobile-view.png` — responsive mobile view
-
-Then replace this section with:
-
 ```markdown
 ![Home screen](screenshots/01-home.png)
 ![Generated lesson plan](screenshots/02-generated-plan.png)
 ![Mobile view](screenshots/03-mobile-view.png)
-```
+```## App Screenshots
+
+### Home Page
+
+![Ustaad Saathi AI home page](screenshots/01-home-page.png)
+
+### Generated Lesson Plan
+
+![AI-generated lesson plan](screenshots/02-generated-lesson-plan.png)
+
+### Mobile or Print View
+
+![Mobile responsive or print view](screenshots/03-print-or-mobile-view.png)
 
 ## Run Locally
 
