@@ -4,7 +4,7 @@ Ustaad Saathi AI is a free, browser-based lesson planning assistant for teachers
 
 ## Live App
 
-**Live URL:** Add your Vercel URL here after deployment, for example: `https://ustaad-saathi-ai.vercel.app`
+'https://ustaad-saathi-ai.vercel.app`
 
 ## The Real Problem
 
